@@ -4,15 +4,30 @@ A mobile application for Tunisian teenagers and young adults to create and join 
 
 ## Features
 
-- 🔐 **Authentication**: Login and registration system
-- 🏠 **Home Feed**: Browse all available activities
+- 🔐 **Authentication**: Login and registration system with profile photo upload
+- 🏠 **Home Feed**: Browse all available activities with beautiful cards
 - 🔍 **Advanced Search**: Search activities by keywords, city, and activity type
-- ➕ **Create Activities**: Create new activities with details (title, description, type, city, date, time, max participants)
+- ➕ **Create Activities**: Create new activities with:
+  - Category selection (main category + subcategory)
+  - Interactive map for location selection (satellite view)
+  - Date, time, and participant limits
 - 👥 **Join Activities**: Join activities and see participant counts
-- 📱 **Profile**: View your profile and joined activities
+- 💬 **Chat System**: Secure chat for activity participants with:
+  - Link blocking for security
+  - Bad word filtering
+  - Real-time messaging
+- 👤 **User Profiles**: 
+  - View your profile with statistics
+  - Follow/Unfollow other users
+  - See followers and following counts
+  - View created and joined activities
+- 📍 **Maps Integration**: 
+  - Interactive maps with satellite view
+  - Location selection for activities
+  - Open in Google Maps or native map apps
 - 🎯 **Filtering**: Filter activities by:
-  - Activity type (Café/Hangout, Food Tour, Hiking & Nature, Camping, Water Sports, Adventure Sports, Desert/Cultural, Wildlife/Safari, Team Building, Social Activities, Travel, Other)
-  - City (Tunis, Sfax, Sousse, Djerba, Hammamet, and more Tunisian cities)
+  - Activity type (Nourriture, Sport, Nature, Rencontres, and more)
+  - City (All major Tunisian cities)
   - Search keywords
 
 ## Tech Stack
@@ -44,13 +59,18 @@ npm start
 activity-app/
 ├── App.js                 # Main app component with navigation
 ├── screens/
-│   ├── LoginScreen.js     # Login screen
-│   ├── RegisterScreen.js  # Registration screen
-│   ├── HomeScreen.js      # Home feed with all activities
-│   ├── SearchScreen.js    # Search and filter activities
-│   ├── CreateActivityScreen.js  # Create new activity
-│   ├── ActivityDetailScreen.js  # Activity details and join
-│   └── ProfileScreen.js   # User profile
+│   ├── LoginScreen.js          # Login screen
+│   ├── RegisterScreen.js       # Registration screen with photo upload
+│   ├── HomeScreen.js           # Home feed with all activities
+│   ├── SearchScreen.js         # Search and filter activities
+│   ├── CreateActivityScreen.js # Create new activity with map
+│   ├── ActivityDetailScreen.js # Activity details, join, and chat
+│   ├── ProfileScreen.js        # User profile with stats
+│   ├── UserProfileScreen.js    # View other users' profiles
+│   └── ChatScreen.js           # Secure chat for activities
+├── DEPLOYMENT.md               # Deployment guide
+├── STORAGE.md                  # Database migration guide
+└── QUICKSTART.md              # Quick start guide
 ├── package.json
 └── README.md
 ```
@@ -64,20 +84,20 @@ activity-app/
 5. **Join**: Tap on any activity to view details and join
 6. **Profile**: Check your profile and manage your account
 
-## Activity Types
+## Activity Categories
 
-- **Café / Hangout**: Visit cafés, cultural bookstores, board games, study sessions
-- **Food Tour**: Try local restaurants, traditional Tunisian dishes, food crawls
-- **Hiking & Nature**: Boukornine National Park, mountain trails, nature walks
-- **Camping**: Organized camping trips, Aïn Soltane, Zencamp
-- **Water Sports**: Kayaking, Scuba Diving, Kiteboarding
-- **Adventure Sports**: Rock Climbing, Paragliding, ULM flights
-- **Desert / Cultural**: Sahara camel treks, troglodyte homes (Matmata), canyon hiking
-- **Wildlife / Safari**: Friguia Park, nature and animal outings
-- **Team Building**: Organized weekends with hiking, meals, games
-- **Social Activities**: Escape Rooms, Bowling, Arcade, Volunteering
-- **Travel**: Group trips and adventures
-- **Other**: Any other activity ideas
+- **Nourriture**: Restaurant, Café, Petit déjeuner, Déjeuner, Dîner, Food Tour, Pâtisserie, Glacier
+- **Sport**: Football, Basketball, Volleyball, Tennis, Natation, Fitness, Yoga, Course à pied
+- **Nature**: Randonnée, Camping, Pique-nique, Observation des oiseaux, Photographie nature
+- **Sports nautiques**: Kayak, Plongée, Kitesurf, Surf, Voile
+- **Sports d'aventure**: Escalade, Parapente, ULM, Spéléologie, Canyoning
+- **Désert / Culture**: Trek dans le désert, Visite culturelle, Maisons troglodytes, Oasis
+- **Faune / Safari**: Parc zoologique, Safari, Observation des animaux
+- **Team Building**: Activités de groupe, Jeux d'équipe, Weekend d'intégration
+- **Activités sociales**: Escape Room, Bowling, Jeux de société, Bénévolat, Cinéma
+- **Rencontres**: Café rencontre, Dîner romantique, Promenade, Cinéma, Concert, Activité en couple, Speed dating, Rencontre amicale
+- **Voyage**: Excursion, Weekend, Road trip, Découverte
+- **Autre**: Autre
 
 ## Cities
 
@@ -101,15 +121,25 @@ The app supports filtering by major Tunisian cities:
 - Tabarka
 - Kélibia
 
+## Recent Updates
+
+- ✅ Chat system with security features
+- ✅ Follow/Unfollow system
+- ✅ Profile photo upload
+- ✅ Interactive maps with satellite view
+- ✅ Beautiful modern UI design
+- ✅ Dating/Rencontres category added
+- ✅ All test data removed
+
 ## Future Enhancements
 
-- Backend API integration
+- Backend API integration (Firebase/Supabase)
 - Real-time notifications
-- Chat functionality for activities
-- Location-based services
+- Push notifications
 - Image uploads for activities
 - User ratings and reviews
-- Push notifications
+- Activity sharing
+- Event reminders
 
 ## Stockage des Données
 
